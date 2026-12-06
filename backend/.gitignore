@@ -1,0 +1,10 @@
+.env
+.env.local-backup
+.venv/
+*.db
+*.db-*
+report_storage/*
+!report_storage/.gitkeep
+__pycache__/
+.pytest_cache/
+.dev_staff_credentials.md

@@ -1,0 +1,19 @@
+{
+  "routes": [
+    { "path": "/", "title": "MaaSaathi" },
+    { "path": "/how-it-works", "title": "How it works" },
+    { "path": "/mother/register", "title": "Get support" },
+    { "path": "/mother/home", "title": "Mother home" },
+    { "path": "/mother/reports", "title": "My reports" },
+    { "path": "/mother/recovery", "title": "My recovery" },
+    { "path": "/mother/talk", "title": "Talk to MaaSaathi" },
+    { "path": "/mother/feel-better", "title": "Feel better" },
+    { "path": "/mother/support", "title": "Human support" },
+    { "path": "/worker", "title": "Health worker workspace" },
+    { "path": "/worker/enrol", "title": "Assisted enrolment" },
+    { "path": "/care-team/apply", "title": "Join the care team" },
+    { "path": "/care-team", "title": "Care team console" },
+    { "path": "/care-team/case/:id", "title": "Care case" },
+    { "path": "/sign-in", "title": "Sign in" }
+  ]
+}

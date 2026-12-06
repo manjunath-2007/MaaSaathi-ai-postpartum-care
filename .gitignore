@@ -1,0 +1,37 @@
+# Environment & secrets
+**/.env
+**/.env.*
+**/.env.local-backup
+!**/.env.example
+**/.dev_staff_credentials.md
+*.pem
+*.key
+
+# Python / Backend
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+**/.pytest_prompt*/
+**/.coverage
+**/htmlcov/
+
+# Node / Frontend
+**/node_modules/
+**/dist/
+**/build/
+**/.vite/
+
+# Databases & encrypted patient/report storage
+**/*.db
+**/*.db-*
+**/*.sqlite
+**/*.sqlite3
+**/report_storage/*
+!**/report_storage/.gitkeep
+
+# Logs & OS artifacts
+**/*.log
+.DS_Store
+Thumbs.db
